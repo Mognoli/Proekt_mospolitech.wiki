@@ -7,7 +7,7 @@
 ## Участники команды
 * [Березина Елизавета](https://github.com/Mognoli/Proekt_mospolitech/wiki/Berezina)
 * [Биктянский Владислав](https://github.com/VAQYBIN)
-* [Жаков Роман](https://github.com/lixxteq)
+* [Жаков Роман](https://github.com/Mognoli/Proekt_mospolitech/wiki/Zhakov)
 * [Мушкин Сергей](https://github.com/Mognoli/Proekt_mospolitech/wiki/Mushkin)
 ## Политика команды
 > Все задачи проекта решаются общими усилиями, в работе учитывается мнение каждого участника.
