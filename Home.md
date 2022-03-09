@@ -5,7 +5,7 @@
 ### Интерфейс
 ### Виды задач
 ## Участники команды
-* [Березина Елизавета](https://github.com/Mognoli)
+* [Березина Елизавета](https://github.com/Mognoli/Proekt_mospolitech/wiki/Berezina)
 * [Биктянский Владислав](https://github.com/VAQYBIN)
 * [Жаков Роман](https://github.com/lixxteq)
 * [Мушкин Сергей](https://github.com/Mognoli/Proekt_mospolitech/wiki/Mushkin)
