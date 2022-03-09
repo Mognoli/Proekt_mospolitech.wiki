@@ -11,7 +11,7 @@
 * [Мушкин Сергей](https://github.com/Fogzan)
 ## Политика команды
 > Все задачи проекта решаются общими усилиями, в работе учитывается мнение каждого участника.
-## [График работы](https://github.com/Mognoli/Proekt_mospolitech/wiki/График-раборы)
+## [График работы](https://github.com/Mognoli/Proekt_mospolitech/wiki/График-работы)
 ## Docker
 ## UseCase
 ## Документация
