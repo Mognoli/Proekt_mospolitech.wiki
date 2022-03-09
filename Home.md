@@ -8,7 +8,7 @@
 * [Березина Елизавета](https://github.com/Mognoli)
 * [Биктянский Владислав](https://github.com/VAQYBIN)
 * [Жаков Роман](https://github.com/lixxteq)
-* [Мушкин Сергей](https://github.com/Fogzan)
+* [Мушкин Сергей](https://github.com/Mognoli/Proekt_mospolitech/wiki/Mushkin)
 ## Политика команды
 > Все задачи проекта решаются общими усилиями, в работе учитывается мнение каждого участника.
 ## [График работы](https://github.com/Mognoli/Proekt_mospolitech/wiki/График-работы)
