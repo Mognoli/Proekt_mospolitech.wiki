@@ -14,5 +14,5 @@
 ## [Диаграмма](https://app.diagrams.net/?src=about#HMognoli%2FProekt_mospolitech%2Fschems%2FUntitled%20Diagram.drawio)
 ## [График работы](https://github.com/Mognoli/Proekt_mospolitech/wiki/График-работы)
 ## Docker
-## UseCase
+## [UseCase](https://app.diagrams.net/?src=about#HMognoli%2FProekt_mospolitech%2Fschems%2FUsecase)
 ## Документация
