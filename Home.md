@@ -18,3 +18,4 @@
 ## [UseCase](https://app.diagrams.net/?src=about#HMognoli%2FProekt_mospolitech%2Fschems%2FUsecase)
 ## [Диаграмма классов](https://app.diagrams.net/?src=about#HMognoli%2FProekt_mospolitech%2Fschems%2Fes%2FDi_class)
 ## [Документация](https://mognoli.github.io/Proekt_mospolitech/)
+## [Тест кейс](https://docs.google.com/spreadsheets/d/1fd48Q0HEuF5wVkA5rW3sBBzwEyQIOFZC3MZNCOgnfFs/edit#gid=1616859938)
